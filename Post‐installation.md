@@ -1,8 +1,7 @@
 <h2>Static IP Configuration</h2>
 
 <h3>Red Hat 6</h3>
-```
-# cd /etc/sysconfig/network-scripts
+```# cd /etc/sysconfig/network-scripts
 # cat ifcfg-eth1 
 TYPE=Ethernet
 BOOTPROTO=static
@@ -18,5 +17,4 @@ ONBOOT=yes
 HWADDR=00:50:56:A7:98:FD  
 DNS1=10.10.49.1
 DNS2=10.10.49.2
-DOMAIN="something.com something-else.com"
-```
+DOMAIN="something.com something-else.com"```
