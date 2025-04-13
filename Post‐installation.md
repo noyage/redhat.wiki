@@ -22,4 +22,30 @@ DNS2=10.10.49.2
 DOMAIN="one.com two.com"
 ```
 
+<h3>Red Hat 7 and above</h3>
+
+```
+# cd /etc/NetworkManager/system-connections/
+# cat ens18.nmconnection 
+[connection]
+id=ens18
+uuid=0d398a59-49c4-336d-90f4-e987170f7ce9
+type=ethernet
+autoconnect-priority=-999
+interface-name=ens18
+timestamp=1744488542
+
+[ethernet]
+
+[ipv4]
+method=manual
+address1=192.168.1.50/24,192.168.1.1
+dns=192.168.1.1
+dns-search=noyage.internal;
+
+[ipv6]
+addr-gen-mode=eui64
+method=auto
+
+[proxy]
 
