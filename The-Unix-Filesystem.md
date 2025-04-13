@@ -29,3 +29,14 @@ Change: 2024-12-19 13:58:26.511758513 -0500
 
 * `user + group + other + selinux`
 * the trailing dot indicates [SELinux](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/using_selinux/getting-started-with-selinux_using-selinux#getting-started-with-selinux_using-selinux) security context
+* user, group and other have read-write-execute permissions
+
+<h3>Change file permissions</h3>
+
+* specify via `ugo` or bits (4+2+1) 
+  * `chmod g+x (filename)`
+  * `chmod 770 (filename`
+
+<h3>Change owner/group</h3>
+
+* `chown user:group (filename)`
