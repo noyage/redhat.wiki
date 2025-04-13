@@ -3,7 +3,7 @@
 * In unix, everything is a file
 * root directory "/"
 
-<h3>Owner/Group
+<h3>Owner/Group</h3>
 
 * all files have an owner and a group
 * `ls` or `stat` command
@@ -28,4 +28,4 @@ Change: 2024-12-19 13:58:26.511758513 -0500
 
 <h3>File Permissions</h3>
 
-* `user|group|other`
+* `user + group + other`
