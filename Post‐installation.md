@@ -1,4 +1,10 @@
 <h2>Static IP Configuration</h2>
+Some basic Git commands are:
+```
+git status
+git add
+git commit
+```
 
 <h3>Red Hat 6</h3>
 ```# cd /etc/sysconfig/network-scripts
