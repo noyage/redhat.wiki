@@ -1,1 +1,1 @@
-Welcome to the redhat wiki!
+* Configure network
