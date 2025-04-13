@@ -8,6 +8,8 @@
 $ ls -l /etc/passwd
 -rw-r--r--. 1 root root 2645 Dec 19 13:58 /etc/passwd
 
+---
+
 $ stat /etc/passwd
   File: /etc/passwd
   Size: 2645      	Blocks: 8          IO Block: 4096   regular file
