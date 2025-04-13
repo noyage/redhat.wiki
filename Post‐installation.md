@@ -2,10 +2,9 @@
 
 <h3>Red Hat 6</h3>
 ``# cd /etc/sysconfig/network-scripts``
-
 ``
-# cd ddd
-# cat ifcfg-eth1 
+cd ddd
+cat ifcfg-eth1 
 TYPE=Ethernet
 BOOTPROTO=static
 IPADDR=10.10.49.26
