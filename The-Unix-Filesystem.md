@@ -28,4 +28,4 @@ Change: 2024-12-19 13:58:26.511758513 -0500
 <h3>File Permissions</h3>
 
 * `user + group + other + selinux`
-* the trailing dot indicates [SELinux](SELinux security context) security context
+* the trailing dot indicates [SELinux](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/using_selinux/getting-started-with-selinux_using-selinux#getting-started-with-selinux_using-selinux) security context
