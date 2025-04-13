@@ -3,7 +3,6 @@
 <h3>Red Hat 6</h3>
 
 ```
-
 # cd /etc/sysconfig/network-scripts
 # cat ifcfg-eth1 
 TYPE=Ethernet
