@@ -1,7 +1,6 @@
-<h3>Root directory</h3>
-
 * In unix, everything is a file
-* root directory "/"
+* root directory "/" at top
+* [The Unix File System](https://homepages.uc.edu/~thomam/Intro_Unix_Text/File_System.html)
 
 <h3>Owner/Group</h3>
 
