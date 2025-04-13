@@ -1,6 +1,7 @@
 <h2>Overview</h2>
+
 * everything in Unix is a file
-* every file belongs to one or more group
+* files belongs to one or more group
 * every file has a user
 * use `ls` or `stat` command to list user/group info:
 
