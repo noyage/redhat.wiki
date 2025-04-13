@@ -6,6 +6,11 @@ git add
 git commit
 ```
 
+<h3>test</h3>
+* one
+* two
+
+
 <h3>Red Hat 6</h3>
 ```# cd /etc/sysconfig/network-scripts
 # cat ifcfg-eth1 
