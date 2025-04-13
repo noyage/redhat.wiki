@@ -1,6 +1,10 @@
-<h3>Everything is a file</h3>
+<h3>Root directory</h3>
 
+* In unix, everything is a file
 * root directory "/"
+
+<h3>Owner/Group
+
 * all files have an owner and a group
 * `ls` or `stat` command
 
@@ -21,3 +25,6 @@ Modify: 2024-12-19 13:58:26.510758416 -0500
 Change: 2024-12-19 13:58:26.511758513 -0500
  Birth: 2024-12-19 13:58:26.510758416 -0500
 ```
+
+<h3>File Permissions</h3>
+* `user|group|other`
