@@ -30,6 +30,7 @@ Change: 2024-12-19 13:58:26.511758513 -0500
 * `user + group + other + selinux`
 * the trailing dot indicates [SELinux](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/using_selinux/getting-started-with-selinux_using-selinux#getting-started-with-selinux_using-selinux) security context
 * user, group and other have read-write-execute permissions
+* `rwx` has a different meaning for directories than for files
 
 <h3>Change file permissions</h3>
 
