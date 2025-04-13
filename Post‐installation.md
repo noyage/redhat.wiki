@@ -4,6 +4,7 @@
 ``# cd /etc/sysconfig/network-scripts``
 
 ``
+# cd ddd
 # cat ifcfg-eth1 
 TYPE=Ethernet
 BOOTPROTO=static
