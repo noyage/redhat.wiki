@@ -1,4 +1,5 @@
 <h2>Static IP Configuration</h2>
+
 Some basic Git commands are:
 ```
 git status
@@ -7,6 +8,7 @@ git commit
 ```
 
 <h3>test</h3>
+
 * eee
 * one
 * two
