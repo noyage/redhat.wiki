@@ -1,0 +1,21 @@
+<h3>Everything is a file</h3>
+
+* root directory "/"
+* all files have an owner and a group
+* `ls` or `stat` command
+
+```
+$ ls -l /etc/passwd
+-rw-r--r--. 1 root root 2645 Dec 19 13:58 /etc/passwd
+
+$ stat /etc/passwd
+  File: /etc/passwd
+  Size: 2645      	Blocks: 8          IO Block: 4096   regular file
+Device: fd00h/64768d	Inode: 201326853   Links: 1
+Access: (0644/-rw-r--r--)  Uid: (    0/    root)   Gid: (    0/    root)
+Context: system_u:object_r:passwd_file_t:s0
+Access: 2025-04-12 16:01:01.335299886 -0400
+Modify: 2024-12-19 13:58:26.510758416 -0500
+Change: 2024-12-19 13:58:26.511758513 -0500
+ Birth: 2024-12-19 13:58:26.510758416 -0500
+```
