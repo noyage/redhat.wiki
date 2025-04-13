@@ -1,4 +1,4 @@
-<h2>Static IP Configuration</h2>
+<h2>Static IP</h2>
 
 <h3>Red Hat 6</h3>
 
