@@ -19,8 +19,7 @@ ONBOOT=yes
 HWADDR=00:50:56:A7:98:FD  
 DNS1=10.10.49.1
 DNS2=10.10.49.2
-DOMAIN="something.com something-else.com"
-
+DOMAIN="one.com two.com"
 ```
 
 
