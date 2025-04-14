@@ -1,8 +1,8 @@
 <h2>via NetworkManager</h2>
 
 * the RedHat way:
-* [nmcli](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/assembly_configuring-and-managing-network-access_configuring-basic-system-settings#configuring-an-ethernet-connection-by-using-nmcli_assembly_connecting-to-an-ethernet-network)
-* [nmtui](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/assembly_configuring-and-managing-network-access_configuring-basic-system-settings#configuring-an-ethernet-connection-by-using-nmtui_assembly_connecting-to-an-ethernet-network)
+* [nmcli](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/assembly_configuring-and-managing-network-access_configuring-basic-system-settings#configuring-an-ethernet-connection-by-using-nmcli_assembly_connecting-to-an-ethernet-network) - cli
+* [nmtui](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/assembly_configuring-and-managing-network-access_configuring-basic-system-settings#configuring-an-ethernet-connection-by-using-nmtui_assembly_connecting-to-an-ethernet-network) - gui
 
 <h2>Static IP</h2>
 
