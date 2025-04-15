@@ -17,5 +17,6 @@
 * `# usedel (username)`
 
 <h3>Modify user's shell</h3>
+
 * change shell: `$ usermod --shell /bin/bash (username)`
 * you can also: `$ chsh --shell /bin/ksj (username)`
