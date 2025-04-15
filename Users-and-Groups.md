@@ -20,8 +20,9 @@
 
 * `# usedel (username)`
 
-<h3>Modify user's shell</h3>
+<h3>Modify user</h3>
 
+* old school way (risky): `# vipw`
 * change shell
   * `$ usermod --shell /bin/bash (username)`
   * `$ chsh --shell /bin/ksh (username)`
