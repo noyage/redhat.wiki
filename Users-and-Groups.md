@@ -13,6 +13,7 @@
 *`# useradd -c "comment field" -d /home/username -s /bin/bash -u UID -g GID -m username`
 
 <h3>Delete user</h3>
+
 * `# usedel (username)`
 
 <h3>Modify user's shell</h3>
