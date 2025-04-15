@@ -18,5 +18,6 @@
 
 <h3>Modify user's shell</h3>
 
-* change shell: `$ usermod --shell /bin/bash (username)`
-* you can also: `$ chsh --shell /bin/ksj (username)`
+* change shell
+  * `$ usermod --shell /bin/bash (username)`
+  * `$ chsh --shell /bin/ksh (username)`
