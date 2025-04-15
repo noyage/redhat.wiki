@@ -13,6 +13,7 @@
 *`# useradd -c "comment field" -d /home/username -s /bin/bash -u UID -g GID -m username`
 
 <h3>Available shells</h3>
+
 * `$ cat /etc/shells`
 
 <h3>Delete user</h3>
