@@ -34,3 +34,9 @@
 * user1:x:1000:1000:RegularUser:/home/user1:/bin/bash
   
 * username : encrypted password : uid : gid : GECOS : home directory : type of shell
+
+<h3> Shadow file </h3>
+
+* user passwords are encrypted
+
+* user : encrypted password : lastchg days : min days : max days : warn days : inactive days: disabled days : not used 
