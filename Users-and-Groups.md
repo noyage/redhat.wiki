@@ -16,7 +16,7 @@
 
 * user1:x:1000:1000:RegularUser:/home/user1:/bin/bash
   
-* username : encrypted password : uid : gid : comments: home directory : type of shell
+* username : encrypted password : uid : gid : GECOS : home directory : type of shell
 
 
 <h3>Available shells</h3>
