@@ -12,6 +12,13 @@
   * `# groupadd -g GID (groupname)`  <-- to specify GID number
 *`# useradd -c "comment field" -d /home/username -s /bin/bash -u UID -g GID -m username`
 
+<h3> /etc/passwd file </h3>
+
+* user1:x:1000:1000:RegularUser:/home/user1:/bin/bash
+  
+* username : encrypted password : uid : gid : comments: home directory : type of shell
+
+
 <h3>Available shells</h3>
 
 * `$ cat /etc/shells`
