@@ -42,3 +42,10 @@
 * user passwords are encrypted
 
 * user : encrypted password : lastchg days : min days : max days : warn days : inactive days: disabled days : not used 
+
+<h3> gshadow file </h3>
+
+* Provides an added layer of protection on the group level. Group passwords can be encrypted and stored in /etc/gshadow
+* only readable as root
+       *  user1 : encrypted password : groupadmins : members
+
