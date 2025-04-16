@@ -28,6 +28,8 @@
   * `$ usermod --shell /bin/bash (username)`
   * `$ chsh --shell /bin/ksh (username)`
 
+<h3> chage command </h3>
+* Set and alter password aging parameters among users
 
 <h3> /etc/passwd file </h3>
 
