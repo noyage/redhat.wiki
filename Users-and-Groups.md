@@ -12,12 +12,6 @@
   * `# groupadd -g GID (groupname)`  <-- to specify GID number
 *`# useradd -c "comment field" -d /home/username -s /bin/bash -u UID -g GID -m username`
 
-<h3> /etc/passwd file </h3>
-
-* user1:x:1000:1000:RegularUser:/home/user1:/bin/bash
-  
-* username : encrypted password : uid : gid : GECOS : home directory : type of shell
-
 
 <h3>Available shells</h3>
 
@@ -33,3 +27,10 @@
 * change shell
   * `$ usermod --shell /bin/bash (username)`
   * `$ chsh --shell /bin/ksh (username)`
+
+
+<h3> /etc/passwd file </h3>
+
+* user1:x:1000:1000:RegularUser:/home/user1:/bin/bash
+  
+* username : encrypted password : uid : gid : GECOS : home directory : type of shell
