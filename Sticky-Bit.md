@@ -11,7 +11,7 @@ $ ls -ld mydir
 drwxrwxrwt   4 root     sys          485 Nov 10 06:01 mydir
 ```
 
-<h3>On file</h3>
+<h3>On files</h3>
 
 The Linux kernel ignores the sticky bit on files.
 
