@@ -5,7 +5,8 @@
 <h3>The UNIX filesystem</h3>
 
 * File ownership/permissions
-* Extended file ACL's (access Control L
+* Extended file ACL's (Access Control List)
+  * When you need more control than User/Group/Other
 * What is a symbolic link?
 * What is a hard link?
 * Why bother having disk partitions?
