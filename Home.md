@@ -8,12 +8,17 @@
 * What is a symbolic link?
 * What is a hard link?
 * Why bother having disk partitions?
+* Why is the environmental variable `$PATH` important?
 
 <h3>Users/Groups</h3>
 * Why would an account not have a shell?
 * How can a user reset password?
 * How can someone with root access reset a user's password?
 * What is `/usr/sbin/vipw`?
+* How can you tell who is logged into a system?
+  * `/usr/bin/who`
+  * `/usr/bin/last`
+  * `/usr/bin/lastb`
 
 <h3>Q/A Networks</h3>
 
