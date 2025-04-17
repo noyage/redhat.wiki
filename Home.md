@@ -15,7 +15,7 @@
 * Why bother having disk partitions?
 * Why is the environmental variable `$PATH` important?
 
-<h3>Users/Groups</h3>
+<h3>Q/A Users/Groups</h3>
 
 * Why would an account not have a shell?
 * How can a user reset password?
