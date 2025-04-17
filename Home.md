@@ -12,6 +12,7 @@
 * Why is the environmental variable `$PATH` important?
 
 <h3>Users/Groups</h3>
+
 * Why would an account not have a shell?
 * How can a user reset password?
 * How can someone with root access reset a user's password?
