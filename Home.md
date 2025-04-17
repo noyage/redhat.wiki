@@ -25,7 +25,7 @@
   * full path vs relative path
 * What is the difference between `./` and `../` ?
   * current directory vs parent directory
-* What does `~` represent?
+* What does tilde `~` represent?
 * Given
 
 ```
