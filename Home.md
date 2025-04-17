@@ -2,6 +2,13 @@
 * [configure network](https://github.com/noyage/redhat/wiki/Network-Configuration)
 * [The Unix File System](https://github.com/noyage/redhat/wiki/The-Unix-Filesystem)
 
+<h3>The UNIX filesystem</h3>
+* File ownership/permissions
+* Extended file ACL's (access Control L
+* What is a symbolic link?
+* What is a hard link?
+* Why bother having disk partitions?
+
 <h3>Users/Groups</h3>
 * Why would an account not have a shell?
 * How can a user reset password?
