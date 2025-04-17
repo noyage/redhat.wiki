@@ -3,7 +3,9 @@
   * compiled code (system binaries such as`/usr/bin/ls`)
   * directories (folder)
   * devices (keyboard, mouse, disk drives, screen, printers,...)
-* all files have a **user** and **group** defined
+* files have a **user** and **group** defined
+* files have 3 sets permissions for user/group/other
+* each permission set is represented by 3 binary digits 
 * root directory "/" at top
 * [The Unix File System](https://homepages.uc.edu/~thomam/Intro_Unix_Text/File_System.html)
 
