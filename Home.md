@@ -4,7 +4,7 @@
 
 <h3>Q/A Networks</h3>
 
-* Disable DHCP and manually configure hostname, static IP address, gateway, netmask
+* Be able to disable DHCP and manually configure hostname, static IP address, gateway, netmask
 * What are the private (non-routable IP networks)?
 * What happens if you don't have a default gateway?
 * How can you test that your default gateway is working?
