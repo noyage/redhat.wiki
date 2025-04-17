@@ -2,6 +2,12 @@
 * [configure network](https://github.com/noyage/redhat/wiki/Network-Configuration)
 * [The Unix File System](https://github.com/noyage/redhat/wiki/The-Unix-Filesystem)
 
+<h3>Users/Groups</h3>
+* Why would an account not have a shell?
+* How can a user reset password?
+* How can someone with root access reset a user's password?
+* What is `/usr/sbin/vipw`?
+
 <h3>Q/A Networks</h3>
 
 * Be able to disable DHCP and manually configure hostname, static IP address, gateway, netmask
@@ -11,6 +17,9 @@
 
 <h3>Q/A Secure Shell</h3>
 
-* `ssh` replaces unencrypted remote access methods: `telnet`, `rsh`, `rlogin`
-* `scp` replaces unencrypted file transfer methods: `rcp`
+* ssh replaced the old "r" commands:
+  * `ssh` replaces unencrypted remote access `telnet`, `rsh`, `rlogin`
+  * `scp` replaces unencrypted file transfer `rcp`
+* Be able to disable password authentication and force users to use ssh keys
+* What's the difference between `scp` and `sftp`?
 
