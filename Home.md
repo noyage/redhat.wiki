@@ -25,6 +25,12 @@
   * full path vs relative path
 * What is the difference between `./` and `../` ?
   * current directory vs parent directory
+* given
+
+```# ls -l /etc/passwd
+-rw-r--r--. 1 root root 938 Apr 12 18:39 /etc/passwd```
+
+* what does 938 represent?
 
 <h3>The UNIX Shell</h3>
 
