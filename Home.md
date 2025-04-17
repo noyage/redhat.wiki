@@ -28,7 +28,7 @@
 * given
 
 ```
-# ls -l /etc/passwd
+$ ls -l /etc/passwd
 -rw-r--r--. 1 root root 938 Apr 12 18:39 /etc/passwd
 ```
 
