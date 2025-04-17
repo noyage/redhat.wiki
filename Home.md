@@ -21,6 +21,7 @@
   * `/usr/bin/who`
   * `/usr/bin/last`
   * `/usr/bin/lastb`
+* Logins via `ssh` are logged in `/var/log/secure`
 
 <h3>Q/A Networks</h3>
 
