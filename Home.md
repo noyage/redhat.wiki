@@ -1,8 +1,4 @@
-* [Official documentation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9)
-* [Configure network interfaces](https://github.com/noyage/redhat/wiki/Network-Configuration)
-* [The Unix File System](https://github.com/noyage/redhat/wiki/The-Unix-Filesystem)
-* [Misc shit](https://github.com/noyage/redhat/wiki/Misc)
-
+* [Official Red Hat 9 documentation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9)
 
 ***
 <h3>Questions</h3>
