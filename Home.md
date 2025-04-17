@@ -25,7 +25,8 @@
   * full path vs relative path
 * What is the difference between `./` and `../` ?
   * current directory vs parent directory
-* given
+* What does `~` represent?
+* Given
 
 ```
 $ ls -l /etc/passwd
@@ -39,6 +40,10 @@ $ ls -l /etc/passwd
 * How can you tell what shells are available on a system?
   * `$ cat /etc/shells`
 * Why is the environmental variable `$PATH` important?
+* Where is `$PATH` set?
+  * `/etc/profile`
+  * `~/.bashrc`
+  * `~/.bash_profile`
 
 <h3>Users/Groups</h3>
 
