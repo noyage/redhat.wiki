@@ -34,6 +34,9 @@ $ ls -l /etc/passwd
 ```
 
 * what does 938 represent?
+* If you did `chmod 600 (file)`, what would the permissions be for this file?
+* What does the sticky bit do on a file?
+* What does the sticky bit do on a directory?
 
 <h3>The UNIX Shell</h3>
 
