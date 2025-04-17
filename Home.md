@@ -3,6 +3,11 @@
 * [The Unix File System](https://github.com/noyage/redhat/wiki/The-Unix-Filesystem)
 * [Misc shit](https://github.com/noyage/redhat/wiki/Misc)
 
+<hr>
+
+***
+
+
 <h3>The UNIX filesystem</h3>
 
 * When would you use Extended file ACL's (Access Control Lists)
