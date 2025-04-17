@@ -1,4 +1,5 @@
 <h3>What is the Shell?</h3>
+
 * the interface between the user and the kernel
 * when a user logs in, `/usr/bin/login` program checks the username and password and then launches whatever shell defined in the user's `/etc/passwd` entry
 * the shell is a Command Line Interpreter (CLI)
