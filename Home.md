@@ -3,6 +3,7 @@
 * [The Unix File System](https://github.com/noyage/redhat/wiki/The-Unix-Filesystem)
 
 <h3>The UNIX filesystem</h3>
+
 * File ownership/permissions
 * Extended file ACL's (access Control L
 * What is a symbolic link?
