@@ -14,6 +14,10 @@
 * What is a hard link?
 * How can you tell if a file has a hard link?
 * Why bother having disk partitions?
+
+<h3>The UNIX Shell</h3>
+* How can you tell what shells are available on a system?
+  * `$ cat /etc/shells`
 * Why is the environmental variable `$PATH` important?
 
 <h3>Q/A Users/Groups</h3>
