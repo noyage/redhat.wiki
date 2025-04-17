@@ -22,4 +22,5 @@
   * `scp` replaces unencrypted file transfer `rcp`
 * Be able to disable password authentication and force users to use ssh keys
 * What's the difference between `scp` and `sftp`?
+  * https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol
 
