@@ -8,6 +8,7 @@
 * Extended file ACL's (Access Control List)
   * When you need more granularity than User/Group/Other
   * for example, you want to allow everyone in a group plus one other UID
+  * `/usr/bin/getfacl` and `/usr/bin/setfacl`
 * What is a symbolic link?
 * What is a hard link?
 * Why bother having disk partitions?
