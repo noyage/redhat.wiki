@@ -27,7 +27,7 @@
   * `$ cat /etc/shells`
 * Why is the environmental variable `$PATH` important?
 
-<h3>Q/A Users/Groups</h3>
+<h3>Users/Groups</h3>
 
 * Why would an account not have a shell?
 * How can a user reset password?
@@ -39,14 +39,14 @@
   * `/usr/bin/lastb`
 * Logins via `ssh` are logged in `/var/log/secure`
 
-<h3>Q/A Networks</h3>
+<h3>Networks</h3>
 
 * Be able to disable DHCP and manually configure hostname, static IP address, gateway, netmask
 * What are the private (non-routable IP networks)?
 * What happens if you don't have a default gateway?
 * How can you test that your default gateway is working?
 
-<h3>Q/A Secure Shell</h3>
+<h3>Secure Shell</h3>
 
 * ssh replaced the old "r" commands:
   * `ssh` replaces unencrypted remote access `telnet`, `rsh`, `rlogin`
