@@ -5,13 +5,14 @@
 
 <h3>The UNIX filesystem</h3>
 
-* File ownership/permissions
-* Extended file ACL's (Access Control List)
+* When would you use Extended file ACL's (Access Control Lists)
   * When you need more granularity than User/Group/Other
   * for example, you want to allow everyone in a group plus one other UID
   * `/usr/bin/getfacl` and `/usr/bin/setfacl`
 * What is a symbolic link?
+* How do you delete a symbolic link?
 * What is a hard link?
+* How can you tell if a file has a hard link?
 * Why bother having disk partitions?
 * Why is the environmental variable `$PATH` important?
 
