@@ -11,6 +11,8 @@
 
 <h3>The UNIX filesystem</h3>
 
+* What is the executable bit on a file used for?
+* What is the executable bit on a directory used for?
 * When would you use Extended file ACL's (Access Control Lists)
   * When you need more granularity than User/Group/Other
   * for example, you want to allow everyone in a group plus one other UID
