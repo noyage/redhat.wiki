@@ -22,6 +22,8 @@
 * How can you tell if a file has a hard link?
 * Why bother having disk partitions?
 * What is the difference between `home/mike` and `/home/mike` ?
+  * full path vs relative path
+* What is the difference between `./` and `../` ?
 
 <h3>The UNIX Shell</h3>
 
