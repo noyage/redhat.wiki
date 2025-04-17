@@ -5,8 +5,10 @@
 * the shell is a Command Line Interpreter (CLI)
   * it interprets the commands the user types in and arranges for them to be carried out
   * the commands a user types in are actually compiled programs (mostly), some are shell _built-ins_
+  * [Shell overview](https://docstore.mik.ua/orelly/unix/unixnut/ch03_01.htm)
 
 <h3>What shells are available to use?</h3>
+
 * most users today use the BASH shell which is the default in Red Hat
 * Other shells (they may to be installed on your system)
   * Bourne shell (sh, written by Stephen Bourne at Bell Labs)
