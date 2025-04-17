@@ -9,4 +9,4 @@
 * porting can be a simple as re-compiling on the new system
 * rich set of tools
 * distributed processing/multi-tasking (opposite of containers)
-* like most OSS, you can trace much every tool/utility to an individual or group of programmers
+* like most Open Source Software, you can trace much every tool/utility to an individual or group of programmers
