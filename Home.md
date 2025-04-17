@@ -13,6 +13,7 @@
 
 * What is the executable bit on a file used for?
 * What is the executable bit on a directory used for?
+* Why is `chmod 777 (filename)` dangerous?
 * When would you use Extended file ACL's (Access Control Lists)
   * When you need more granularity than User/Group/Other
   * for example, you want to allow everyone in a group plus one other UID
