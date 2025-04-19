@@ -17,6 +17,7 @@
 
 * download ISO file
 * create a bootable USB flash drive - use `dd` to write iso to flash drive:
+  * use `lsblk` to verify which disk you will be installing Linux on
   * `dd if=file.iso of=/dev/sdX bs=1M conv=fdatasync,notrunc`
 
 <h3>UEFI Secure Boot</h3>
