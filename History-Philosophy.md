@@ -1,3 +1,13 @@
+<h3>Brief History of GNU/Linux</h3>
+
+* 1984: Richard Stallman starts GNU (GNU's Not Unix) project - create a free Unix, did not have a kernel
+* 1991: Linus Torvalds creates kernel called Linux
+* Linux + GNU = GNU/Linux (sadly usually just called Linux)
+* 1993: Red Hat Inc. founded
+* 1994: Red Hat Linux 1.0 released Nov 1994
+
+<h3>The Unix Philosophy</h3>
+
 * each program does one thing well
 * 1 tool -> 1 function
 * reusable tools
