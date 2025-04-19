@@ -28,4 +28,4 @@
 
 <h3>Hardware Requirements</h3>
 
-* [Red Hat Documentation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html-single/interactively_installing_rhel_from_installation_media/index#preparing-the-rhel-installation)
+* Check [Red Hat Documentation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html-single/interactively_installing_rhel_from_installation_media/index#preparing-the-rhel-installation)
