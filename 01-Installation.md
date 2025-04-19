@@ -27,4 +27,4 @@
 * If you plan to install a Beta release of Red Hat Enterprise Linux, on systems having UEFI Secure Boot enabled, then first disable the UEFI Secure Boot option and then begin the installation.
 
 <h3>Hardware Requirements</h3>
-* check [Red Hat Documentation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html-single/interactively_installing_rhel_from_installation_media/index)
+* check [zzz](https://noyage.com/)
