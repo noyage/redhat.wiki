@@ -20,7 +20,7 @@
   * use `lsblk` to verify which disk you will writing the ISO to
   * `dd if=file.iso of=/dev/sdX bs=1M conv=fdatasync,notrunc`
 
-<h3>UEFI Secure Boot</h3>
+<h3>BIOS tweaks</h3>
 
 * UEFI Secure Boot requires that the operating system kernel is signed with a recognized private key, which the system’s firmware verifies using the corresponding public key.
 *  For Red Hat Enterprise Linux Beta releases, the kernel is signed with a Red Hat Beta-specific public key, which the system fails to recognize by default.
