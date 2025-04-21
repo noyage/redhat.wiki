@@ -5,6 +5,8 @@
 * What does "recursive" mean?
   * `chmod -R 644 (directory)`
 * Why is `chmod 777 (filename)` dangerous?
+  * 777 will allow every user, every group and root to have full control of directories, files, etc
+  * Would be a huge security risk and cause permission issues.
 * When would you use Extended file ACL's (Access Control Lists)
   * When you need more granularity than User/Group/Other
   * for example, you want to allow everyone in a group plus one other UID
