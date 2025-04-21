@@ -1,3 +1,6 @@
+### What is a filesystem
+
+
 * In unix, everything is a file
   * data files
   * compiled code (system binaries such as`/usr/bin/ls`)
