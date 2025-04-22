@@ -26,6 +26,16 @@
 * note for VM's, it's ok to create a filesystem on the whole disk (`/dev/sdb` etc)
 * for physical machines, create partitions on a disk and then put a fs on the partition
 
+1. Partition the hard drive (optional if a VM)
+
+  * make sure drive exists in `lsblk`
+  * use `format` or `parted` to partition a disk:
+    * `parted /dev/sdb`
+    * `format /dev/sdb`
+2. Create an `ext4` or `xfs` filesystem on the partition (or entire disk)
+  * `mkfs.xfs /dev/sdb1`
+  * `mkfs.ext4 /dev/sdb1`
+
 ## UNIX
 
 * In unix, everything is a file
