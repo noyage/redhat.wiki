@@ -1,4 +1,21 @@
 ### What is a filesystem
+* a logical container that is used to store files and directories. 
+*  Each system is created in a separate partition or logical volume
+*  a typical RHEL system usually has many file systems
+*  2 are created by default on RHEL
+   *  / and /boot
+   * others created after installation; /home , /opt, /tmp , /var, /usr
+
+### Types of filesystems
+* Several types of file systems
+*  3 basic groups
+  * disk-based
+    * For hard disks using SCSI, iSCSi, SAS, SATA, USB, Fibre Channel
+  * network-based
+    * disk-based file systems shared over a network for remote access 
+  * memory-based
+    * virtual. Created automatically at system setup
+* The first 2 types store information persistently ; any data in virtual file systems are lost upon system reboot.
 
 
 * In unix, everything is a file
