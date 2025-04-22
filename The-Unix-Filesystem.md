@@ -24,6 +24,7 @@
 
 ### Creating a filesystem
 * note for VM's, it's ok to create a filesystem on the whole disk (`/dev/sdb` etc)
+* for physical machines, create partitions on a disk and then put a fs on the partition
 
 ## UNIX
 
