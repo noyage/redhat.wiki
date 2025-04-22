@@ -22,6 +22,10 @@
 * Ubuntu uses EXT4 by default
 *  RHEL uses XFS by default
 
+### Creating a filesystem
+* note for VM's, it's ok to create a filesystem on the whole disk (`/dev/sdb` etc)
+
+## UNIX
 
 * In unix, everything is a file
   * data files
