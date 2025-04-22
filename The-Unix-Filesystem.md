@@ -17,6 +17,11 @@
     * virtual. Created automatically at system setup
 * The first 2 types store information persistently ; any data in virtual file systems are lost upon system reboot.
 
+### Linux File Systems
+* Rocky linux uses XFS by default
+* Ubuntu uses EXT4 by default
+*  RHEL uses XFS by default
+
 
 * In unix, everything is a file
   * data files
