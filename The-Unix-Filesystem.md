@@ -18,9 +18,8 @@
 * The first 2 types store information persistently ; any data in virtual file systems are lost upon system reboot.
 
 ### Linux File Systems
-* Rocky linux uses XFS by default
-* Ubuntu uses EXT4 by default
-*  RHEL uses XFS by default
+* RedHat-based linuxes (RHEL/Rocky/Alma/...) all use XFS by default
+* Debian-based linuxes (includes Ubuntu) use EXT4 by default
 
 ### Creating a filesystem
 * note for VM's, it's ok to create a filesystem on the whole disk (`/dev/sdb` etc)
