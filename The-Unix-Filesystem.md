@@ -32,8 +32,9 @@
     * `parted /dev/sdb`
     * `format /dev/sdb`
 2. Create an `ext4` or `xfs` filesystem on the partition (or entire disk)
-  * `mkfs.xfs /dev/sdb1`
+  * `mkfs.xfs /dev/sdb1` (where 1 is the partition number)
   * `mkfs.ext4 /dev/sdb1`
+  * to use entire disk, use `/dev/sdb` instead of `/dev/sdbX`
 
 ## UNIX
 
