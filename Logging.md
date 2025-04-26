@@ -11,6 +11,8 @@
 * keep in mind log rotation
 
 ## Managing Logs
+* `/etc/logrotate.conf`
+* `/etc/logrotate.d`
 
 ### /var directory
 
