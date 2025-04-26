@@ -24,6 +24,9 @@
 ### Show mounted filesystems
 * `$ df -h`
 * `$ mount`
+* `$ mount -t xfs`
+* `$ mount -t ext4`
+* `$ cat /etc/fstab` <-- filesystems mounted at boot time
 
 ### Creating a filesystem
 * note for VM's, it's ok to create a filesystem on the whole disk (`/dev/sdb` etc)
