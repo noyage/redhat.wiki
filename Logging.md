@@ -16,11 +16,11 @@ syslog (System Logs)
 * `/etc/logrotate.conf`
 * `/etc/logrotate.d`
 
-### /var directory
-
-wtmp file
-encrypted
-must use last command to read wtmp file.
+### wtmp
+* Succesful logins stored in `/var/log/wtmp` (stored as a binary file)
+* Failed logins stored in `/var/log/btmp`
+* `$ last`
+* `$ lastb`
 
 lastb
  shows failed login attempts
