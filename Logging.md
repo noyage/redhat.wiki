@@ -1,6 +1,8 @@
 ## Logins
 * `$ who` shows users currently logged in
 * `$ whoami` who am i?
+* `$id` info about you (or other users)
+  * `$id (username)`
 * `$ last` shows users who logged into this host
 * `$ lastb` shows failed logins
 
