@@ -1,3 +1,15 @@
+## Logins
+* `$ who` shows users currently logged in
+* `$ whoami` who am i?
+* `$ last` shows users who logged into this host
+* `$ lastb` shows failed logins
+
+### Login logs
+* `sshd` logs to `/var/log/secure`
+* keep in mind log rotation
+
+## Managing Logs
+
 ### /var directory
 
 wtmp file
