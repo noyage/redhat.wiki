@@ -1,3 +1,5 @@
+syslog (System Logs)
+
 ## Logins
 * `$ who` shows users currently logged in
 * `$ whoami` who am i?
