@@ -19,7 +19,7 @@ syslog (System Logs)
 ### wtmp
 * Successful logins stored in `/var/log/wtmp` (stored as a binary file)
   * `$ last`
-* Failed logins stored in `/var/log/btmp`
+* Failed logins stored in `/var/log/btmp` (binary file)
   * `$ lastb`
-* also see /var/log/secure for logins
+* also see `/var/log/secure` for logins
 
