@@ -17,12 +17,9 @@ syslog (System Logs)
 * `/etc/logrotate.d`
 
 ### wtmp
-* Succesful logins stored in `/var/log/wtmp` (stored as a binary file)
+* Successful logins stored in `/var/log/wtmp` (stored as a binary file)
+  * `$ last`
 * Failed logins stored in `/var/log/btmp`
-* `$ last`
-* `$ lastb`
-
-lastb
- shows failed login attempts
-- also shown on /var/log/secure
+  * `$ lastb`
+* also see /var/log/secure for logins
 
