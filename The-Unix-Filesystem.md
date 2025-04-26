@@ -21,6 +21,10 @@
 * RedHat-based linuxes (RHEL/Rocky/Alma/...) all use XFS by default
 * Debian-based linuxes (includes Ubuntu) use EXT4 by default
 
+### Show mounted filesystems
+* `$ df -h`
+* `$ mount`
+
 ### Creating a filesystem
 * note for VM's, it's ok to create a filesystem on the whole disk (`/dev/sdb` etc)
 * for physical machines, create partitions on a disk and then put a fs on the partition
