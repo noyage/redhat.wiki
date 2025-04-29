@@ -1,6 +1,6 @@
 ### Logical Volume Manager
 
-* Check available space
+* check available space
   * `# vgs`
 * list physical devices available to LVM
   * `# pvdisplay`
