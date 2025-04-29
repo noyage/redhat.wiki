@@ -1,6 +1,9 @@
-### Logical Volume Manager
+## Logical Volume Manager
 
-* https://linuxhandbook.com/lvm-guide/
+### Components of LVM
+* PV - Physical volumes (disk devices)
+* VG - Volume groups (typically use just one VG)
+* LV - Logical volumes (one LV for each filesystem)
 
 ### Some commands
 
