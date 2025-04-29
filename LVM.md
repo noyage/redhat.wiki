@@ -17,13 +17,13 @@
   * `# lvdisplay`
 
 
-### Grow EXT4 filesystem under LVM control
+### Grow EXT4 filesystem
 ```
 # lvextend -L +8G /dev/mapper/xyz
 # resize2fs /dev/mapper/xyz
 ```
 
-### Grow XFS filesystem under LVM control
+### Grow XFS filesystem
 ```
 # lvextend -L +8G /dev/mapper/xyz
 # xfs_growfs /dev/mapper/xyz
