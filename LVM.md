@@ -1,9 +1,9 @@
 ## Logical Volume Manager
 
 ### Components of LVM
-* PV - Physical Volumes (disk devices)
-* VG - Volume Groups (typically use just one VG)
-* LV - Logical Volumes (one LV for each filesystem)
+* Physical Volumes (PV) - disk devices
+* Volume Groups (VG) - typically use just one VG
+* Logical Volumes (LV) - one LV for each filesystem
 
 ### Some commands
 
