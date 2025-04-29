@@ -1,6 +1,6 @@
 ### Logical Volume Manager
 
-* https://en.wikipedia.org/wiki/Logical_Volume_Manager_(Linux)
+* https://linuxhandbook.com/lvm-guide/
 
 ### Some commands
 
