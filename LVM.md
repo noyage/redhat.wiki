@@ -1,4 +1,6 @@
 ## Logical Volume Manager
+* LVM is used to manage disk storage
+* allows filesystems to be resized, span across multiple physical disks, use random disk space, etc.
 
 ### Components of LVM
 * Physical Volumes (PV) - disk devices
