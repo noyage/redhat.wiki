@@ -73,3 +73,8 @@ divided into one or more logical partitions called logical volumes
 # lvextend -L +8G /dev/mapper/xyz
 # xfs_growfs /dev/mapper/xyz
 ```
+
+### Fdisk vs Gdisk
+*  Both use different disk partition table schemes 
+*  Fdisk uses MBR(Master Boot Record) 
+*  Gdisk uses GPT(Globally Unique Disk Identifier Partition Table) used by UEFI (Unified Extensible Firmware Interface)
