@@ -4,8 +4,21 @@
 * `# lsblk`
 * `# fdisk -l`
 * `# parted --> print`
+
+## Example add sdb to LVM
+You may have to label the disk and add a partition:
+```
+# parted /dev/sdb
+# mklabel gpt
+# mkpart primary 4096s 100%
 ```
 
+## Add to LVM
+```
+# pvcreate /dev/sdb
+# vgextend (vg-name) /dev/sdb
+# vgs
+```
 
 # Background Info
 
