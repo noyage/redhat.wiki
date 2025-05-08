@@ -1,3 +1,14 @@
+# Adding a disk to LVM
+
+## List available disks
+* `# lsblk`
+* `# fdisk -l`
+* `# parted --> print`
+```
+
+
+# Background Info
+
 ## Logical Volume Manager
 * LVM is used to manage disk storage
 * allows filesystems to be resized, span across multiple physical disks, use random disk space, etc.
