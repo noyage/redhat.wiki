@@ -7,6 +7,13 @@
 
 ## Create a PV, VG, LV and filesystem on the LV
 ```
+# pvcreate /dev/sdb
+# vgcreate myvg /dev/sdb
+# lvcreate -L 30G -n mylv myvg
+
+# mkfs.xfs /dev/mapper/myvg-mylv   <--- xfs filesystem
+# mkfs.ext4 /dev/mapper/myvg-mylv   <--- ext4 filesystem
+
 ```
 
 ## Example add sdb to LVM
