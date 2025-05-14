@@ -1,5 +1,5 @@
 ### What is a filesystem
-* a logical container that is used to store files and directories. 
+* a logical database that is used to store files and directories. 
 *  Each system is created in a separate partition or logical volume
 *  a typical RHEL system usually has many file systems
 *  2 are created by default on RHEL
